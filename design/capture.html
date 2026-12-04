@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mouna AI · Artboard</title><style>html,body{margin:0;background:#e9e7f0;width:max-content}iframe{display:block;border:0;background:white}body{padding:0}</style></head><body><iframe id="artboard" title="Mouna AI design artboard"></iframe><script>
+const p=new URLSearchParams(location.search), mobile=p.get('device')==='mobile', frame=document.getElementById('artboard');
+frame.width=mobile?390:1280;frame.height=mobile?844:900;
+const q=new URLSearchParams(p);q.set('clean','1');q.delete('device');
+frame.addEventListener('load',async()=>{if(p.get('full')==='1'){await frame.contentDocument.fonts.ready;await Promise.all(Array.from(frame.contentDocument.images).map(im=>{im.loading='eager';return im.decode().catch(()=>{});}));requestAnimationFrame(()=>requestAnimationFrame(()=>{frame.height=Math.max(mobile?844:900,frame.contentDocument.documentElement.scrollHeight);document.body.dataset.ready='true';}));}else document.body.dataset.ready='true';});
+const original=p.get('original');frame.src=original?'../'+original:'index.html?'+q;
+</script></body></html>

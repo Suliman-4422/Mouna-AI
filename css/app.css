@@ -1,6 +1,6 @@
 /* Mouna AI · household web app (full window, responsive; no device mock-up) */
 .app-body{background:#fff;min-height:100vh;min-height:100dvh;overflow:hidden}
-.ar-font{font-family:"Thmanyah",var(--font-ui)}
+.ar-font{font-family:"IBM Plex Sans Arabic",var(--font-ui)}
 .skip{position:absolute;top:8px;inset-inline-start:8px;z-index:300;padding:10px 14px;border-radius:10px;background:var(--deep);color:#fff;font:600 14px/1 var(--font-ui);transform:translateY(-200%)}
 .skip:focus{transform:none}
 
