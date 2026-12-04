@@ -28,7 +28,7 @@ Deep links into the app: `app.html#home`, `#pantry`, `#shop`, `#orders`, `#more`
 
 - **Motion:** anime.js 4.4.1 (MIT), vendored in `vendor/`. Scroll reveals, word-split headlines, SVG line drawing, springs, count-ups.
 - **Interaction patterns** follow kokonutui components (notification stack, cart button, smooth drawer, AI state loading, magnet button, background paths, dot field, swipe tabs), rebuilt in vanilla JS because kokonutui itself is React + Tailwind.
-- **Fonts:** Bricolage Grotesque (display) + Figtree (interface) from Google Fonts; Thmanyah Sans (Arabic) self-hosted in `fonts/`.
+- **Fonts:** Bricolage Grotesque (display) + Figtree (interface) from Google Fonts; IBM Plex Sans Arabic, all self-hosted in `fonts/` with their SIL OFL notices.
 - Respects `prefers-reduced-motion`: animations are skipped and content shows in its final state.
 
 ## Households
@@ -56,3 +56,7 @@ Colours, radii, shadows and fonts are tokens in `css/base.css` (`:root`). Change
 
 - Prototype data is local (no backend). The app keeps its state while the page is open; a reload resets it.
 - Accuracy and training dates for live models are left as `[MAE after testing]` and `[training date]` placeholders until the models are evaluated.
+
+## Role 5 design handoff
+
+Open [`design/index.html`](design/index.html) for the bilingual interactive screen designs. Start with [`docs/design.md`](docs/design.md) for the screen inventory, implementation notes, evidence and validation. All numbers in the design prototype are sample fixtures.

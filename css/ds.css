@@ -28,7 +28,7 @@
 .t-h2{font:700 20px/1.4 var(--font-ui);color:var(--deep)}
 .t-body{font-size:16px;line-height:1.5}
 .t-small{font-size:13px;color:var(--ink-2)}
-.t-ar{font:900 36px/1.4 "Thmanyah",sans-serif;color:var(--deep)}
+.t-ar{font:900 36px/1.4 "IBM Plex Sans Arabic",sans-serif;color:var(--deep)}
 .demo-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .demo-row+.demo-row{margin-top:14px}
 .ds-form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}

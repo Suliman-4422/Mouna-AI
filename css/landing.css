@@ -15,7 +15,7 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 .lang-btn{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 10px;border-radius:999px;color:var(--ink-2);font:600 14px/1 var(--font-ui);transition:color .2s,background-color .2s}
 .lang-btn svg{width:16px;height:16px}
 .lang-btn:hover{color:var(--deep);background:var(--tint)}
-html[lang="en"] .lang-btn [data-t="lang"]{font-family:"Thmanyah",var(--font-ui)}
+html[lang="en"] .lang-btn [data-t="lang"]{font-family:"IBM Plex Sans Arabic",var(--font-ui)}
 .menu-btn{display:none}
 .mnav{display:flex;flex-direction:column;padding:8px 16px 16px;border-top:1px solid var(--line);background:#fff}
 .mnav a{padding:14px 4px;border-bottom:1px solid var(--line-soft);color:var(--deep);font-weight:600;font-size:17px}

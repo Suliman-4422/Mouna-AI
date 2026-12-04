@@ -1,0 +1,202 @@
+[
+  {
+    "page": "index.html",
+    "requestedLang": "en",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "Know what's running out before it does.",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "index.html",
+    "requestedLang": "en",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "Know what's running out before it does.",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "index.html",
+    "requestedLang": "ar",
+    "device": "desktop",
+    "dir": "rtl",
+    "heading": "اعرف إيه اللي هيخلص قبل ما يخلص.",
+    "lang": "ar",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "index.html",
+    "requestedLang": "ar",
+    "device": "mobile",
+    "dir": "rtl",
+    "heading": "اعرف إيه اللي هيخلص قبل ما يخلص.",
+    "lang": "ar",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "app.html",
+    "requestedLang": "en",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "El Nour Market",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "app.html",
+    "requestedLang": "en",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "El Nour Market",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "app.html",
+    "requestedLang": "ar",
+    "device": "desktop",
+    "dir": "rtl",
+    "heading": "النور ماركت",
+    "lang": "ar",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "app.html",
+    "requestedLang": "ar",
+    "device": "mobile",
+    "dir": "rtl",
+    "heading": "النور ماركت",
+    "lang": "ar",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "store.html",
+    "requestedLang": "en",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "Today at El Nour Market",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "store.html",
+    "requestedLang": "en",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "Today at El Nour Market",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "store.html",
+    "requestedLang": "ar",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "Today at El Nour Market",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "store.html",
+    "requestedLang": "ar",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "Today at El Nour Market",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "admin.html",
+    "requestedLang": "en",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "AI models",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "admin.html",
+    "requestedLang": "en",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "AI models",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "admin.html",
+    "requestedLang": "ar",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "AI models",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "admin.html",
+    "requestedLang": "ar",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "AI models",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "design-system.html",
+    "requestedLang": "en",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "Design system",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "design-system.html",
+    "requestedLang": "en",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "Design system",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  },
+  {
+    "page": "design-system.html",
+    "requestedLang": "ar",
+    "device": "desktop",
+    "dir": "ltr",
+    "heading": "Design system",
+    "lang": "en",
+    "scrollWidth": 1280,
+    "width": 1280
+  },
+  {
+    "page": "design-system.html",
+    "requestedLang": "ar",
+    "device": "mobile",
+    "dir": "ltr",
+    "heading": "Design system",
+    "lang": "en",
+    "scrollWidth": 390,
+    "width": 390
+  }
+]
