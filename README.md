@@ -4,33 +4,36 @@ A static, multi-page build of the Mouna AI design (Alexandria University data sc
 
 ## Open it
 
-Double-click `index.html`, or serve the folder:
+Serve the folder (the pages are rendered by JavaScript, so a local server works better than double-clicking):
 
 ```
-python -m http.server 8797 --directory mouna-site
+python -m http.server 8797
 ```
 
-Then open http://localhost:8797. There are no build steps. Everything is plain HTML, CSS and JS.
+Then open http://localhost:8797. There are no build steps. Everything is plain HTML, CSS and JS. On Windows, `start.bat` does the same.
 
 ## Pages
 
 | File | What it is |
 |---|---|
-| `index.html` | Public landing page, English + Arabic (toggle in the header) |
-| `app.html` | Household app (design by Mahmoud, role 5): overview, pantry, stores, price comparison, split basket with the consolidation suggestion, checkout, orders, sign-up and household setup (EN + AR, sidebar on desktop, bottom tabs on phones) |
-| `store.html` | Store workspace (same design): store sign-in, products & stock, preparing an order with expiry dates |
-| `admin.html` | Admin panel: the 21 AI models, filter, search, detail drawer |
-| `design-system.html` | Tokens, type, components and motion reference (still shows the previous app components) |
-| `design/index.html` | Mahmoud's design preview: every screen on one page, with a screen picker, plus the empty / error states |
+| `index.html` | Public landing page: hero, how it works, homes, features, smart features, for stores, questions |
+| `app.html` | Household app: overview, pantry, stores, price comparison, split basket with the consolidation suggestion, checkout, orders, sign-up, household setup and **smart features** (the 2 live and the upcoming AI features) |
+| `store.html` | Store workspace: store sign-in, products & stock, preparing an order with expiry dates |
+| `admin.html` | Admin: the 21 AI models, live / coming-soon filter, search and a detail panel for each |
+| `design-system.html` | Design system: logo, colour, type, space and shape, components, cards, icons and the rules every screen follows |
+| `design/index.html` | Design preview: every screen on one page, with a screen picker, plus the empty / error states |
 
-Deep links: `app.html?view=home`, `pantry`, `stores`, `compare`, `cart`, `suggestion`, `checkout`, `order`, `auth`, `household`; `store.html?view=merchant-login`, `inventory`, `merchant-order`. Add `&lang=ar` for Arabic (the choice is remembered across pages). A store view opened on `app.html` (or a household view on `store.html`) moves to the right page by itself.
+Every page is English + Egyptian Arabic (toggle in the header), with a sidebar on desktop and bottom tabs on phones. The design is Mahmoud's (role 5); the landing, admin, design-system and smart-features screens were added later in the same style.
+
+Deep links: `app.html?view=home`, `pantry`, `stores`, `compare`, `cart`, `suggestion`, `checkout`, `order`, `auth` (add `&mode=login` for sign-in), `household`, `smart`; `store.html?view=merchant-login`, `inventory`, `merchant-order`. Add `&lang=ar` for Arabic (the choice is remembered across pages). A store view opened on `app.html` (or a household view on `store.html`) moves to the right page by itself.
 
 ## Stack
 
-- **Motion:** anime.js 4.4.1 (MIT), vendored in `vendor/`. Scroll reveals, word-split headlines, SVG line drawing, springs, count-ups.
-- **Interaction patterns** follow kokonutui components (notification stack, cart button, smooth drawer, AI state loading, magnet button, background paths, dot field, swipe tabs), rebuilt in vanilla JS because kokonutui itself is React + Tailwind.
-- **Fonts:** Bricolage Grotesque (display) + Figtree (interface) from Google Fonts; IBM Plex Sans Arabic, all self-hosted in `fonts/` with their SIL OFL notices.
+- **One renderer for every page:** `design/design.js` (Mahmoud's screens) plus `design/pages.js` (landing, admin, design system, smart features), both bilingual template functions. Each HTML page sets `window.MOUNA_APP = { mode }` (`landing`, `customer`, `store`, `admin`, `system`) and the script draws that page's screens. Links between pages are worked out from the view name.
+- **Styles:** tokens in `css/base.css`; components in `design/design.css` and `design/premium.css`; the added pages in `design/pages.css`. Icons come from `js/core.js`.
+- **Fonts:** Bricolage Grotesque (display), Figtree (interface) and IBM Plex Sans Arabic, all self-hosted in `fonts/` with their SIL OFL notices. Nothing loads from another site.
 - Respects `prefers-reduced-motion`: animations are skipped and content shows in its final state.
+- The previous pages (`js/app.js`, `js/landing.js`, `js/dash.js`, their CSS and anime.js) were removed; they are in git history.
 
 ## Households
 
@@ -49,9 +52,11 @@ A static site with no build step: publish the folder root as it is.
 
 All links are relative, so the site also works from a sub-path (for example `username.github.io/repo/`). `start.bat` is only for running it locally on Windows.
 
+`_headers` adds basic security headers on Netlify and Cloudflare Pages (no MIME sniffing, no framing by other sites, a strict referrer policy, camera only for this site). Add a Content-Security-Policy once the pages call Supabase, because it has to allow the project URL.
+
 ## Changing the look
 
-Colours, radii, shadows and fonts are tokens in `css/base.css` (`:root`). Change them there and every page follows. The app screens add their own styles in `design/design.css` and `design/premium.css`. The approved logo is `design/assets/mouna-logo-approved.png` (the app uses the small `mouna-logo-480.webp` copy); the mark is `design/assets/mouna-mark.svg`, also used for `favicon.svg` and the `brand-mark` SVG on the landing, admin and design-system pages.
+Colours, radii, shadows and fonts are tokens in `css/base.css` (`:root`). Change them there and every page follows. Screen styles live in `design/design.css`, `design/premium.css` and `design/pages.css`; `design-system.html` shows all of them in one place. The approved logo is `design/assets/mouna-logo-approved.png` (pages use the small `mouna-logo-480.webp` copy); the mark is `design/assets/mouna-mark.svg` (also `favicon.svg`), with a light version for dark backgrounds.
 
 ## Notes
 

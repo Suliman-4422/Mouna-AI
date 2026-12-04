@@ -1,0 +1,7 @@
+# Security headers for Netlify and Cloudflare Pages (other hosts ignore this file).
+# Add a Content-Security-Policy once the pages talk to Supabase (it needs connect-src for the project URL).
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(self), microphone=(), geolocation=(), payment=()
