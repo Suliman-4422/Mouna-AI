@@ -1,5 +1,7 @@
 /* Presentation fixtures only. Replace at the integration boundary, never copy prices into production UI. */
 window.MOUNA_DEMO = {
+  // Signed-in demo person. The real app replaces this with the user's profile and household from Supabase.
+  profile:{first:['Mahmud','محمود'], name:['Mahmud Salah','محمود صلاح'], initials:'MS', household:['The Hassan home','بيت حسن']},
   stores: [
     {id:'nour', name:['El Nour Market','النور ماركت'], area:['Smouha','سموحة'], mark:'EN', delivery:15, eta:35, open:true, color:'violet'},
     {id:'bahary', name:['Bahary Supermarket','بحري سوبرماركت'], area:['Bahary','بحري'], mark:'BS', delivery:20, eta:45, open:true, color:'green'},
