@@ -2,72 +2,26 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mouna Admin · AI models</title>
-<meta name="description" content="Mouna AI admin panel: the 21 AI models behind the product, their status and where they are used.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mouna AI · Admin · AI models</title>
+<meta name="description" content="Mouna AI admin: the 21 AI models behind the product, what each does and which are live.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<script>(function(r){r.classList.add('anim');setTimeout(function(){if(!window.__khzReady){r.classList.remove('anim');r.classList.add('no-anim');}},3000);})(document.documentElement)</script>
+<script>(function(r){try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('khz-lang');if(l==='ar'){r.lang='ar';r.dir='rtl';}}catch(e){}})(document.documentElement)</script>
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/dash.css">
+<link rel="stylesheet" href="design/design.css">
+<link rel="stylesheet" href="design/premium.css">
+<link rel="stylesheet" href="design/pages.css">
 </head>
-<body class="dash-body" data-page="admin">
-<div class="shell">
-  <aside class="sb" aria-label="Admin navigation">
-    <a class="brand" href="index.html" aria-label="Mouna Admin home">
-      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true"><g class="lid"><rect x="35" y="3" width="30" height="11" rx="5" fill="#A78BFA"/><rect x="11" y="18" width="78" height="15" rx="7" fill="#A78BFA"/></g><rect x="6" y="37" width="88" height="60" rx="19" fill="#FFFFFF"/><path d="M24 80V52l26 18 26-18v28" fill="none" stroke="#2E1065" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span class="brand-name">Mouna <b>Admin</b></span>
-    </a>
-    <nav class="sb-nav">
-      <span class="sb-ind" aria-hidden="true"></span>
-      <button type="button" data-soon><i data-i="chart"></i>Overview</button>
-      <button type="button" data-soon><i data-i="users"></i>Households &amp; users</button>
-      <a href="store.html"><i data-i="store"></i>Partner stores<span class="count num">2</span></a>
-      <button type="button" data-soon><i data-i="box"></i>Product catalogue</button>
-      <button type="button" data-soon><i data-i="pantry"></i>Consumption norms</button>
-      <button type="button" data-soon><i data-i="bread"></i>Recipes</button>
-      <button type="button" data-soon><i data-i="orders"></i>Orders monitor</button>
-      <button type="button" data-soon><i data-i="upload"></i>Data import</button>
-      <a href="admin.html" aria-current="page"><i data-i="brain"></i>AI models</a>
-      <button type="button" data-soon><i data-i="gear"></i>Content &amp; settings</button>
-    </nav>
-    <div class="sb-foot">
-      <a href="index.html"><i data-i="left"></i>Mouna website</a>
-      <a href="design-system.html"><i data-i="grid"></i>Design system</a>
-      <a href="app.html#home"><i data-i="home"></i>Household app</a>
-    </div>
-  </aside>
-  <div class="sb-scrim" data-sb-close></div>
-
-  <div class="main">
-    <header class="topbar">
-      <button class="icon-btn sb-toggle" type="button" aria-label="Open navigation" data-sb-open><i data-i="menu"></i></button>
-      <label class="search"><span class="sr-only">Search models</span><i data-i="search"></i><input class="input" type="search" id="mSearch" placeholder="Search models"></label>
-      <div class="tb-right">
-        <button class="icon-btn tb-bell" type="button" aria-label="Notifications" data-soon><i data-i="bell"></i><i></i></button>
-        <span class="me"><span class="ini">PT</span><span class="nm">Project team</span></span>
-      </div>
-    </header>
-
-    <main class="content" id="main">
-      <div class="pg-head" data-reveal>
-        <div><h1>AI models</h1><p id="mSummary">21 models · 2 live · 19 designed and waiting for data</p></div>
-        <div class="seg filters" role="group" aria-label="Filter models" id="mFilter">
-          <button class="fchip" type="button" data-value="all" aria-pressed="true">All <span class="num">&nbsp;21</span></button>
-          <button class="fchip" type="button" data-value="live" aria-pressed="false">Live <span class="num">&nbsp;2</span></button>
-          <button class="fchip" type="button" data-value="soon" aria-pressed="false">Coming soon <span class="num">&nbsp;19</span></button>
-        </div>
-      </div>
-      <div class="tbl-wrap" data-reveal data-delay="120">
-        <table class="tbl">
-          <thead><tr><th scope="col">#</th><th scope="col">Model</th><th scope="col">Used in</th><th scope="col">Status</th><th scope="col">Version</th><th scope="col">Accuracy</th><th scope="col">Last trained</th></tr></thead>
-          <tbody id="mRows"></tbody>
-        </table>
-      </div>
-    </main>
-  </div>
-</div>
-<script src="vendor/anime.umd.min.js"></script>
+<body>
+<a class="skip-link" href="#main">Skip to content / انتقل للمحتوى</a>
+<div id="app"><noscript><p style="padding:24px;font-family:sans-serif">Mouna AI needs JavaScript to run. مُونة محتاجة JavaScript عشان تشتغل.</p></noscript></div>
+<div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+<!-- Design: Mahmoud Salah Ibrahim (role 5), design/. Screens run on sample data in design/demo-data.js until they are wired to Supabase. -->
+<script>window.MOUNA_APP = { mode: 'admin', assets: 'design/assets/' };</script>
 <script src="js/core.js"></script>
-<script src="js/dash.js"></script>
+<script src="design/demo-data.js"></script>
+<script src="design/pages.js"></script>
+<script src="design/design.js"></script>
 </body>
 </html>
