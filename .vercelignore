@@ -1,0 +1,9 @@
+start.bat
+README.md
+.git
+engine/
+supabase/
+scripts/
+docs/
+js/db.js
+*.py
