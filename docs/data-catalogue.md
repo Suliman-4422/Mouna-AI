@@ -7,7 +7,7 @@
 | B | Bahary | EGP 20 | 20–35 min | 07:00–01:00 |
 | C | Sidi Gaber | EGP 10 | 35–55 min | 24 h |
 
-The stores are fictional. The Alexandria areas come from migration `0009`; until it is applied, the live site still shows the earlier Cairo areas.
+The stores are fictional. The Alexandria areas come from migration `0009`, applied on 25 Dec 2026.
 
 ## Sources at a glance
 | Data | Source | Date | Status |

@@ -2,7 +2,7 @@
 
 ## 4.1 Overview
 
-The prototype runs at https://mouna-ai.vercel.app. It has a landing page, a household application, a dashboard for each of three stores, an admin page, and a public list of the 21 models. Everything in Sections 4.2 to 4.5 is **Completed**, unless marked otherwise. The figures were taken from the live site on 24 December 2026 with the demonstration account. They show the stores' earlier area names, in Cairo. A change to Alexandria areas is written, but it has not been applied to the live database.
+The prototype runs at https://mouna-ai.vercel.app. It has a landing page, a household application, a dashboard for each of three stores, an admin page, and a public list of the 21 models. Everything in Sections 4.2 to 4.5 is **Completed**, unless marked otherwise. The figures were taken from the live site on 25 December 2026 with the demonstration account.
 
 ## 4.2 Household Application
 
@@ -62,7 +62,7 @@ In @tab:example, the home (a man, a woman, a teenage boy and a girl) uses milk m
 
 ## 4.5 Data and its Preparation
 
-Table: Data in the prototype, read from the live site on 24 December 2026 {#tab:data widths=2.2,1.4,6}
+Table: Data in the prototype, read from the live site on 25 December 2026 {#tab:data widths=2.2,1.4,6}
 
 | Data | Amount | Origin and quality |
 |---|---|---|
@@ -85,25 +85,25 @@ The engine has 12 test functions with 14 cases. They cover the baseline, the fiv
 
 ### Functional checks (Completed, with two gaps)
 
-@tab:func gives the result of the 17-point checklist. The customer checks were repeated on the live site on 24 December. The store and admin checks need private passwords, so for them we report the result of 4 December, when a local copy ran against the same database.
+@tab:func gives the result of the 17-point checklist. The customer checks were repeated on the live site on 25 December, after the last update. The store and admin checks need private passwords, so for them we report the result of 4 December, when a local copy ran against the same database.
 
 Table: Functional checks {#tab:func widths=0.8,5.6,3.4}
 
 | No. | Check | Result |
 |---|---|---|
-| 1 | The demonstration home opens (4 members, 12 pantry items, 5 orders) | Pass, 24 Dec |
-| 2 | The catalogue lists 30 families and 53 products with photos | Pass, 24 Dec |
-| 3 | Offers are ranked by price per unit | Pass, 24 Dec |
-| 4 | The cart is split by store, with a suggestion | Pass, 24 Dec |
-| 5 | "Move them" merges the cart (EGP 300 to 292) | Pass, 24 Dec |
-| 6 | Checkout creates an order and lowers stock; cancelling restores it | Pass, 24 Dec |
+| 1 | The demonstration home opens (4 members, 12 pantry items, 5 orders) | Pass, 25 Dec |
+| 2 | The catalogue lists 30 families and 53 products with photos | Pass, 25 Dec |
+| 3 | Offers are ranked by price per unit | Pass, 25 Dec |
+| 4 | The cart is split by store, with a suggestion | Pass, 25 Dec |
+| 5 | "Move them" merges the cart (EGP 300 to 292) | Pass, 25 Dec |
+| 6 | Checkout creates an order and lowers stock; cancelling restores it | Pass, 25 Dec |
 | 7 | Each store sees only its own orders | Pass, 4 Dec |
 | 8 | A store writes dates and moves an order to "delivered" | Pass, 4 Dec |
 | 9 | Delivered items enter the pantry with their dates | Pass, 4 Dec |
-| 10 | "Used some" lowers the amount and the days left | Pass, 24 Dec |
-| 11 | The stated basis matches the number of finished packs | Pass, 24 Dec |
+| 10 | "Used some" lowers the amount and the days left | Pass, 25 Dec |
+| 11 | The stated basis matches the number of finished packs | Pass, 25 Dec |
 | 12 | A store cannot reset the site | Pass, 4 Dec |
-| 13 | A visitor without an account cannot call functions or read homes | Pass, 24 Dec |
+| 13 | A visitor without an account cannot call functions or read homes | Pass, 25 Dec |
 | 14 | The admin reset rebuilds the starting data | Pass, 4 Dec. Not repeated, because it deletes customer accounts |
 | 15 | Python engine agrees with the SQL engine | Pass, 24 Dec, against SQL results saved earlier |
 | 16 | A new person can sign up without a confirmation email | **Fail**: the setting still asks for one |

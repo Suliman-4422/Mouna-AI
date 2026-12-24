@@ -27,10 +27,10 @@ Table: Functional requirements {#tab:fr widths=0.7,4,1.6,1.2,3}
 
 Table: Quality requirements and constraints {#tab:nfr widths=1.6,4.4,3.6}
 
-| Area | Requirement | State on 24 December 2026 |
+| Area | Requirement | State on 25 December 2026 |
 |---|---|---|
 | Security | Every table has row-level security; the browser holds only the publishable key | Met: 13 of 13 tables, 23 policies (from the migrations) |
-| Isolation | A home sees only its own data; a store sees only its own orders and offers | Met in the checks of 4 December; the anonymous part was repeated on 24 December |
+| Isolation | A home sees only its own data; a store sees only its own orders and offers | Met in the checks of 4 December; the anonymous part was repeated on 25 December |
 | Privacy | No phone number at sign-up; the planned survey is anonymous | Met; survey planned |
 | Language | English and Egyptian Arabic, with right-to-left layout | Met |
 | Small screens | Usable at a width of 375 px without sideways scrolling | Met at 375 px in earlier checks; the pantry was re-checked at 390 px |

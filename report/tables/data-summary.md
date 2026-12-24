@@ -1,6 +1,6 @@
 # Data summary (live database)
 
-Read on 2026-12-24 through the public API with the demo account. Prices are **simulated estimates**.
+Read on 2026-12-25 through the public API with the demo account. Prices are **simulated estimates**.
 
 | Item | Count |
 |---|---|
@@ -25,9 +25,9 @@ Read on 2026-12-24 through the public API with the demo account. Prices are **si
 
 | Store | Area | Delivery fee (EGP) | Minutes | Offers | Not sold | Out of stock | Switched off |
 |---|---|---|---|---|---|---|---|
-| A | Nasr City | 15.0 | 25–40 | 52 | 1 | 0 | 0 |
-| B | Heliopolis | 20.0 | 20–35 | 46 | 7 | 1 | 1 |
-| C | Maadi | 10.0 | 35–55 | 47 | 6 | 0 | 0 |
+| A | Smouha | 15.0 | 25–40 | 52 | 1 | 0 | 0 |
+| B | Bahary | 20.0 | 20–35 | 46 | 7 | 1 | 1 |
+| C | Sidi Gaber | 10.0 | 35–55 | 47 | 6 | 0 | 0 |
 
 ## Price per base unit (EGP)
 

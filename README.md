@@ -34,7 +34,7 @@ App links: `app.html#signup`, `#login`, `#demo` (opens the demo account), `#home
 
 ## Accounts and data
 
-- **Backend: Supabase** (Postgres + Auth + Row Level Security + Realtime). Schema, policies and functions in `supabase/migrations/` (0001–0009; 0009 is not applied to the live project yet), seed in `supabase/seed.sql` (built by `scripts/build_seed.py` from `supabase/seed/*.csv`). The publishable key is in `js/config.js`; no secret keys are in this repo.
+- **Backend: Supabase** (Postgres + Auth + Row Level Security + Realtime). Schema, policies and functions in `supabase/migrations/` (0001–0009; all applied to the live project), seed in `supabase/seed.sql` (built by `scripts/build_seed.py` from `supabase/seed/*.csv`). The publishable key is in `js/config.js`; no secret keys are in this repo.
 - **3 stores: A, B, C**, each with its own dashboard login.
 - **30 product families, 53 products** (23 type and size variants, e.g. Indomie flavours, Juhayna milk full / half / skimmed in 200 ml / 1 L / 1.5 L), 145 store offers, 424 consumption norms. Prices are **simulated** for the project.
 - **Demo account:** `demo@mouna.app` / `demo1234` ("Open the demo"): a 4-person home, a pantry with history, a cart split between A and C with a bundling suggestion, and orders in every state. "Reset demo data" in More puts it back.

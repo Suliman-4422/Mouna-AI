@@ -5,7 +5,7 @@
   (the last production deployment, 2026-12-05, is recorded as the "Vercel" status on commit `1e32e4f`). `.vercelignore` keeps
   `supabase/`, `engine/`, `scripts/`, `docs/`, `report/` and the unused `js/db.js` out of the site.
 - **Backend**: Supabase project `mouna-ai` (ref `witunktmhkzsdxeuowei`, Frankfurt, free plan). Migrations `supabase/migrations/0001–0009`,
-  then `supabase/seed.sql`. `0009` (Alexandria areas) is written but **not applied yet**. The browser only has the **publishable** key (`js/config.js`); RLS protects the data.
+  then `supabase/seed.sql`. `0009` (Alexandria areas) was applied on 25 Dec 2026. The browser only has the **publishable** key (`js/config.js`); RLS protects the data.
 - **Accounts**: created with `private.make_user(email, password, name)` in the SQL editor, then set `profiles.role` / `store_id`.
   Passwords are kept outside the repo.
 - **Dashboard settings to check** (Auth): turn **off** "Confirm email" (Sign In / Providers → Email) for instant sign-up,

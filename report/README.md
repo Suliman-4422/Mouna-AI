@@ -24,11 +24,11 @@ To rebuild (Windows with Word): `node report/build/build.js` (needs the `docx` n
 - [ ] Each member reviews their part (Part 4 of the brief). Amin should read 4.4 and 4.6 first
 
 ## Needs a decision from Marwan
-- **Migration `0009`** (Alexandria store areas) is written but not applied to the live database. The landing page in this branch already shows the new areas, so apply it when this branch is merged.
 - **"Confirm email"** is still on in Supabase (check 16).
-- **Pull request to `jedooabdelhady/Mouna-AI`** (T12): not opened.
+- **Pull request to `jedooabdelhady/Mouna-AI`** (T12): opened on 24 Dec 2026, waiting for the team's review.
 
 ## Differences from the brief
+- Migration `0009` was applied to the live database on 25 Dec 2026. The comment inside the file still says "not yet applied", because old migrations are not edited.
 - The Supabase connector available on 24 Dec was signed in to another account, so nothing could be read as an administrator. The catalogue was read through the site's public API, and the schema summary and ERD come from the migration files. The security advisors were not read.
 - `docs/deployment.md` was wrong and the README right: the repository is linked to Vercel.
 - `docs/engine.md` had the numbers of models 1 and 2 swapped. Fixed.

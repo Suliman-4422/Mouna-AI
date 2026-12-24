@@ -6,7 +6,7 @@
 
 ## Live site, customer side
 
-`python report/build/live_checks.py`, 24 Dec 2026, on https://mouna-ai.vercel.app with the public demo account. The script resets the demo home before and after, cancels its test order, and confirms that stock is unchanged.
+`python report/build/live_checks.py`, 25 Dec 2026 (same results as on 24 Dec), on https://mouna-ai.vercel.app with the public demo account. The script resets the demo home before and after, cancels its test order, and confirms that stock is unchanged.
 
 | No. | Check | Result | Detail |
 |---|---|---|---|
@@ -28,7 +28,7 @@
 
 Numbers follow `docs/test-checklist.md`; `x` and `end` rows are extra.
 
-## Not repeated on 24 Dec 2026
+## Not repeated on 24 or 25 Dec 2026
 
 - **15**: the Python engine was compared with SQL results saved earlier (`engine/tests/parity_cases.json`), not with fresh ones.
 - **7, 8, 9, 12**: need store or admin passwords. Last result: pass, 4 Dec 2026.

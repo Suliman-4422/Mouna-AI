@@ -45,7 +45,7 @@
   "no": 11,
   "name": "Basis is \"learning\" with finished packs and \"similar homes\" without",
   "ok": true,
-  "note": "{'similar_homes': 8, 'learning': 4}"
+  "note": "{'learning': 4, 'similar_homes': 8}"
  },
  {
   "no": 10,
