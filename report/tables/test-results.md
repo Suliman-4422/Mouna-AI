@@ -30,6 +30,7 @@ Numbers follow `docs/test-checklist.md`; `x` and `end` rows are extra.
 
 ## Not repeated on 24 Dec 2026
 
+- **15**: the Python engine was compared with SQL results saved earlier (`engine/tests/parity_cases.json`), not with fresh ones.
 - **7, 8, 9, 12**: need store or admin passwords. Last result: pass, 4 Dec 2026.
 - **14**: "Reset the site" deletes every customer account. Last result: pass, 4 Dec 2026.
 - **16**: open. `mailer_autoconfirm` is false, so sign-up sends a confirmation email.

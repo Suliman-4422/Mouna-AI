@@ -10,7 +10,7 @@ InstaShop lets customers order from local supermarkets, pharmacies and other sho
 
 PantryWise keeps a pantry that a family shares, estimates expiry dates, reminds users before food expires, and sends a shopping list to several American stores. Its listing does not state that it predicts when an item will run out [@pantrywise].
 
-Researchers at Loughborough University tested a concept application called Pantry with 10 consumers, and the reported drop in food waste was 34% [@foodnav], [@woolley]. The group was very small, and the developers said that a longer test was needed. We take it as a sign that the idea is worth testing, and not as an effect that we expect to repeat.
+A concept application called Pantry was developed by researchers at Loughborough University [@woolley]. A news article reports a test with 10 consumers, in which food waste fell by 34% [@foodnav]. The group was very small, and the developers said that a longer test was needed. We take it as a sign that the idea is worth testing, and not as an effect that we expect to repeat.
 
 ### Studies of household consumption
 

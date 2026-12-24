@@ -20,6 +20,7 @@ To rebuild (Windows with Word): `node report/build/build.js` (needs the `docx` n
 - [ ] Haitham: confirm the reason for 53 branded products (1.5)
 - [ ] Confirm the responsibilities in Table 8
 - [ ] A screenshot of the store dashboard (needs a store login), for 4.3
+- [ ] Read the cited papers in full: only records or abstracts were read for the journal, conference and arXiv papers
 - [ ] Each member reviews their part (Part 4 of the brief). Amin should read 4.4 and 4.6 first
 
 ## Needs a decision from Marwan

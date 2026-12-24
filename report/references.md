@@ -1,6 +1,6 @@
 # References
 
-Style: IEEE. The report numbers them in order of first use. Each entry was opened on 24 December 2026; "record" means that the publisher's Crossref record was read, not the full paper.
+Style: IEEE. The report numbers them in order of first use. All were looked up on 24 December 2026. For the journal, conference and arXiv papers, only the publisher's record or the abstract was read, not the full text. **Read a paper in full before you defend a claim from it.** The web pages were read.
 
 - [@unnews] UN News, "With 783 million people going hungry, a fifth of all food goes to waste," Mar. 27, 2024. [Online]. Available: https://news.un.org/en/story/2024/03/1148036. Accessed: Dec. 24, 2026.
 - [@instashop] InstaShop Ltd., "instashop: Groceries & more," App Store listing. [Online]. Available: https://apps.apple.com/ae/app/instashop/id989276051. Accessed: Dec. 24, 2026.

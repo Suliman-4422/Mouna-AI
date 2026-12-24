@@ -81,7 +81,7 @@ The norms need a clear warning. The team typed in a daily amount for an adult ma
 
 ### Unit tests (Completed)
 
-The engine has 12 test functions with 14 cases. They cover the baseline, the five-pack limit, the one-day floor, the weights, and missing data. They also check that the Python copy gives the same numbers as the SQL functions. On 24 December 2026, the command `python -m pytest -q engine/tests` gave 14 passed.
+The engine has 12 test functions with 14 cases. They cover the baseline, the five-pack limit, the one-day floor, the weights, and missing data. They also compare the Python copy with results saved earlier from the SQL functions. On 24 December 2026, the command `python -m pytest -q engine/tests` gave 14 passed.
 
 ### Functional checks (Completed, with two gaps)
 
@@ -105,7 +105,7 @@ Table: Functional checks {#tab:func widths=0.8,5.6,3.4}
 | 12 | A store cannot reset the site | Pass, 4 Dec |
 | 13 | A visitor without an account cannot call functions or read homes | Pass, 24 Dec |
 | 14 | The admin reset rebuilds the starting data | Pass, 4 Dec. Not repeated, because it deletes customer accounts |
-| 15 | Python and SQL engines agree | Pass, 24 Dec |
+| 15 | Python engine agrees with the SQL engine | Pass, 24 Dec, against SQL results saved earlier |
 | 16 | A new person can sign up without a confirmation email | **Fail**: the setting still asks for one |
 | 17 | All checks on the deployed site | **Partly**: store and admin checks remain |
 
