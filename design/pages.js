@@ -149,7 +149,7 @@ window.MOUNA_PAGES = (ui) => {
   function landing() {
     const go = (to, txt, cls) => link(to, txt, cls);
     /* the three partner stores of the live site (supabase/seed/stores.csv) */
-    const LIVE_STORES = [{ mark: 'A', color: '', name: ['A', 'A'], area: ['Nasr City', 'مدينة نصر'] }, { mark: 'B', color: 'green', name: ['B', 'B'], area: ['Heliopolis', 'مصر الجديدة'] }, { mark: 'C', color: 'amber', name: ['C', 'C'], area: ['Maadi', 'المعادي'] }];
+    const LIVE_STORES = [{ mark: 'A', color: '', name: ['A', 'A'], area: ['Smouha', 'سموحة'] }, { mark: 'B', color: 'green', name: ['B', 'B'], area: ['Bahary', 'بحري'] }, { mark: 'C', color: 'amber', name: ['C', 'C'], area: ['Sidi Gaber', 'سيدي جابر'] }];
     const steps = [
       ['cart', t('Order essentials', 'اطلب الأساسيات'), t('Compare milk, bread, rice and oil across three partner stores, by unit price.', 'قارن اللبن والعيش والرز والزيت في 3 متاجر شريكة، بسعر الوحدة.')],
       ['pantry', t('The pantry fills itself', 'المخزن بيتملى لوحده'), t('Delivered items land in your pantry with their quantities and expiry dates.', 'الطلبات لما توصل بتدخل مخزنك بكمياتها وتواريخ صلاحيتها.')],

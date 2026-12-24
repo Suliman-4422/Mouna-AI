@@ -5,9 +5,9 @@ delete from public.products where true; delete from public.product_families wher
 alter table public.products alter column id restart with 1;
 alter table public.stores alter column id restart with 1;
 insert into public.stores (slug,name_en,name_ar,area_en,area_ar,delivery_fee,delivery_min,delivery_max,opens_at,closes_at,login_email) values
-('store-a','A','A','Nasr City','مدينة نصر','15','25','40','08:00','02:00','store-a@mouna.app'),
-('store-b','B','B','Heliopolis','مصر الجديدة','20','20','35','07:00','01:00','store-b@mouna.app'),
-('store-c','C','C','Maadi','المعادي','10','35','55','00:00','23:59','store-c@mouna.app');
+('store-a','A','A','Smouha','سموحة','15','25','40','08:00','02:00','store-a@mouna.app'),
+('store-b','B','B','Bahary','بحري','20','20','35','07:00','01:00','store-b@mouna.app'),
+('store-c','C','C','Sidi Gaber','سيدي جابر','10','35','55','00:00','23:59','store-c@mouna.app');
 insert into public.product_families (key,brand_en,brand_ar,name_en,name_ar,category,image_path,sort) values
 ('juhayna-milk','Juhayna','جهينة','Milk','لبن','dairy','assets/products/juhayna-milk.jpg','1'),
 ('almarai-milk','Almarai','المراعي','Milk','حليب','dairy','assets/products/almarai-milk.jpg','2'),

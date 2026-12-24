@@ -15,9 +15,9 @@ NORM_SRC = 'v0 estimate: adult-male daily amount x energy ratio (FAO/WHO/UNU 200
 
 STORES = [
   # slug, name_en, name_ar, area_en, area_ar, fee, min, max, opens, closes, login
-  ('store-a', 'A', 'A', 'Nasr City', 'مدينة نصر', 15, 25, 40, '08:00', '02:00', 'store-a@mouna.app'),
-  ('store-b', 'B', 'B', 'Heliopolis', 'مصر الجديدة', 20, 20, 35, '07:00', '01:00', 'store-b@mouna.app'),
-  ('store-c', 'C', 'C', 'Maadi', 'المعادي', 10, 35, 55, '00:00', '23:59', 'store-c@mouna.app'),
+  ('store-a', 'A', 'A', 'Smouha', 'سموحة', 15, 25, 40, '08:00', '02:00', 'store-a@mouna.app'),
+  ('store-b', 'B', 'B', 'Bahary', 'بحري', 20, 20, 35, '07:00', '01:00', 'store-b@mouna.app'),
+  ('store-c', 'C', 'C', 'Sidi Gaber', 'سيدي جابر', 10, 35, 55, '00:00', '23:59', 'store-c@mouna.app'),
 ]
 L = lambda v: ('%g L' % v, '%g لتر' % v) if v >= 1 else ('%g ml' % (v * 1000), '%g مل' % (v * 1000))
 KG = lambda v: ('%g kg' % v, '%g كيلو' % v) if v >= 1 else ('%g g' % (v * 1000), '%g جرام' % (v * 1000))
