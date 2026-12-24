@@ -18,7 +18,7 @@
 | 14 | Admin "Reset the site" wipes customer data and rebuilds the demo | pass (after fix 0007) |
 | 15 | Python engine parity with SQL (`pytest engine/tests`) | 14 passed |
 | 16 | New sign-up with a real email | needs "Confirm email" turned off in the Supabase dashboard; until then sign-up sends a confirmation email |
-| 17 | Same checks on https://mouna-ai.vercel.app | pending: deploy needs a Vercel login |
+| 17 | Same checks on https://mouna-ai.vercel.app | partly: 1–6, 10, 11 and 13 pass on 2026-12-24 (`report/tables/test-results.md`); 7, 8, 9, 12, 14 still need a store or admin login |
 
 Bugs found and fixed while testing: customer and store sessions in the same browser overwrote each other (separate storage keys now);
 sign-out signed out every device (now local); `reset_demo` failed on Supabase's DELETE-without-WHERE guard (migration 0007);
